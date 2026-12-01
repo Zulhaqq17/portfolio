@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Fikri</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <div class="paper">
+        <header class="navbar">
+            <a class="logo" href="index.html">Zulhaqq.</a>
+            <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a class="active" href="projects.html">Projects</a>
+                <a href="skills.html">Skills</a>
+                <a href="education.html">Education</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <a class="contact-btn" href="contact.html">Let's Talk ↗</a>
+        </header>
+
+        <main class="page-content">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="separator">›</span>
+                <span class="current">Projects</span>
+            </nav>
+            <p class="eyebrow">02 / MY CREATIVE WORK</p>
+            <h1>Things I've <span>created.</span></h1>
+            <p class="page-subtitle">A collection of my learning journey and projects.</p>
+
+            <div class="project-grid">
+
+                <article class="project-card reveal" data-modal="modal-1">
+                    <div class="project-thumb">
+                        <img src="img/Project-1.png" alt="Personal Portfolio Website">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Web Development</span>
+                        <h2>Personal Portfolio Website</h2>
+                        <p>A personal website built using HTML, CSS and JavaScript.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-modal="modal-2">
+                    <div class="project-thumb">
+                        <img src="img/Picture-2.1.png" alt="Room Booking System">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">UI/UX Design</span>
+                        <h2>Room Booking System</h2>
+                        <p>A Room Booking system created for lecturers in MICosT using HTML, CSS, and JavaScript.</p>
+                        <div class="project-tags">
+                            <span>UI/UX</span><span>Figma</span><span>FYP Diploma</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-modal="modal-3">
+                    <div class="project-thumb">
+                        <img src="img/Project-3.png" alt="Workshop 1">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">CLI Application</span>
+                        <h2>Workshop 1</h2>
+                        <p>A Machine Inventory System created to manage farm machinery and equipment.
+                            The system operates through a Command-Line Interface (CLI) and is built using C++.
+                        </p>
+                        <div class="project-tags">
+                            <span>C++</span><span>CLI</span><span>Inventory Management</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-modal="modal-4">
+                    <div class="project-thumb">
+                        <img src="img/workshop-2.png" alt="Workshop 2">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Web Development</span>
+                        <h2>SmartStock-Web Based Inventory Management System</h2>
+                        <p>Lead a group project to develop an Inventory Management System for SME's </p>
+                        <div class="project-tags">
+                            <span>Group
+                                Project</span><span>Laravel</span><span>Python</span><span>Docker</span><span>Git</span><span>Github</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-modal="modal-5">
+                    <div class="project-thumb">
+                        <img src="img/game-1.png" alt="Game Dev 1">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Game Development</span>
+                        <h2>Space Rocks</h2>
+                        <p>Created a 2D arcade style asteroid shooter by following GameMaker's official Space Rocks
+                            tutorial.</p>
+                        <div class="project-tags">
+                            <span>Learning</span><span>Game Engine</span><span>Tutorial Based Project</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-modal="modal-4">
+                    <div class="project-thumb">
+                        <img src="img/Project-4.png" alt="Coming Soon">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Coming Soon</span>
+                        <h2>Coming Soon</h2>
+                        <p>Another project to be added to my portfolio.</p>
+                        <div class="project-tags">
+                            <span>Learning</span><span>Experiment</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </main>
+
+        <footer>
+            <p>© <span id="year"></span> Zulhaq. All rights reserved.</p>
+            <a href="index.html">Back Home ↑</a>
+        </footer>
+    </div>
+
+    <!-- PROJECT MODALS -->
+
+    <div class="project-modal-overlay" id="modal-1">
+        <div class="project-modal">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <div class="modal-image">
+                <img src="img/Project-1.png" alt="Personal Portfolio Website">
+            </div>
+            <div class="modal-body">
+                <span class="project-category">Web Development</span>
+                <h2>Personal Portfolio Website</h2>
+                <p>A personal website built using HTML, CSS and JavaScript. This project showcases my ability to design
+                    and develop a responsive, visually appealing website from scratch. It includes multiple pages,
+                    smooth animations, and a clean editorial-style layout.</p>
+                <div class="modal-details">
+                    <h3>What I Did</h3>
+                    <ul>
+                        <li>Designed the full UI layout with a paper/editorial theme</li>
+                        <li>Built responsive navigation with mobile hamburger menu</li>
+                        <li>Implemented scroll-reveal animations using Intersection Observer</li>
+                        <li>Created a multi-page structure with consistent styling</li>
+                    </ul>
+                </div>
+                <div class="project-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-modal-overlay" id="modal-2">
+        <div class="project-modal">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <div class="modal-image">
+                <img src="img/Picture-2.1.png" alt="Room Booking System">
+            </div>
+            <div class="modal-body">
+                <span class="project-category">UI/UX Design</span>
+                <h2>Room Booking System</h2>
+                <p>A Room Booking system created for lecturers in MICosT using HTML, CSS, and JavaScript. This was my
+                    Final Year Project for my Diploma.</p>
+                <div class="modal-details">
+                    <h3>What I Did</h3>
+                    <ul>
+                        <li>Designed the user interface and user experience in Figma</li>
+                        <li>Created wireframes and interactive prototypes</li>
+                        <li>Conducted user research and usability testing</li>
+                        <li>Built the front-end with HTML, CSS, and JavaScript</li>
+                    </ul>
+                </div>
+                <div class="project-tags">
+                    <span>UI/UX</span><span>Figma</span><span>FYP Diploma</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-modal-overlay" id="modal-3">
+        <div class="project-modal">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <div class="modal-image">
+                <img src="img/Project-3.png" alt="Workshop 1">
+            </div>
+            <div class="modal-body">
+                <span class="project-category">CLI Application</span>
+                <h2>Workshop 1</h2>
+                <p>A C++ command-line inventory management system designed to manage farm machinery and equipment. It
+                    allows users to add, update, delete, search, and view machinery records through a text-based
+                    interface.</p>
+                <div class="modal-details">
+                    <h3>What I Did</h3>
+                    <ul>
+                        <li>Developed the inventory management system using C++.</li>
+                        <li>Implemented functionality to add, update, and delete machinery records.</li>
+                        <li>Created search functionality to find specific equipment</li>
+                        <li>Implemented inventory listing to display stored machinery records.</li>
+                    </ul>
+                </div>
+                <div class="project-tags">
+                    <span>C++</span><span>CLI</span><span>Inventory Management</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-modal-overlay" id="modal-4">
+        <div class="project-modal">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <div class="modal-image">
+                <img src="img/workshop-2.png" alt="Workshop 2">
+            </div>
+            <div class="modal-body">
+                <span class="project-category">Web Developing</span>
+                <h2>Web Based Inventory Management System</h2>
+                <p>Assigned to lead a group project focused on developing an inventory management system for SMEs to
+                    monitor stock levels, manage inventory, and improve inventory operations.</p>
+                <p>Responsible for the development of the AI automation module, responsible for generating automated
+                    alerts for expired items, near-expiry items, and low-stock levels, as well as providing item
+                    spoilage predictions and demand forecasts.
+                </p>
+
+                <div class="modal-details">
+                    <h3>What I Did</h3>
+                    <ul>
+                        <li>Learned how Python for AI automation.</li>
+                        <li>Implemented automated alerts for expired, near-expiry, and low-stock items.</li>
+                        <li>Worked with Laravel and PHP for web application development.</li>
+                        <li>Learned how to use Docker for application containerization and development environment</li>
+                        <li>Explored web development frameworks such as Laravel.</li>
+                        <li>Gained hands-on experience working with different development tools and technologies.</li>
+                        <li>Learned how to work in a team using Git / Github for version control and project management
+                    </ul>
+                </div>
+                <div class="project-tags">
+                    <span>Group
+                        Project</span><span>Laravel</span><span>Python</span><span>Docker</span><span>Git</span><span>Github</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-modal-overlay" id="modal-5">
+        <div class="project-modal">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <div class="modal-image">
+                <img src="img/game-1.png" alt="Game Development">
+            </div>
+            <div class="modal-body">
+                <span class="project-category">Game Development</span>
+                <h2>Space Rocks</h2>
+                <p>Created a 2D arcade style asteroid shooter by following GameMaker's official
+                    Space Rocks tutorial. The project introduced me to the fundamentals
+                    of game development and helped me understand how gameplay mechanics work together.</p>
+                <div class="modal-details">
+                    <h3>What i Learned</h3>
+                    <ul>
+                        <li>Learned new Engine called GameMaker Studio 2</li>
+                        <li>Learned Game Engine Language (GML)</li>
+                        <li>Implemented player movement, rotation and shooting mechanics.</li>
+                        <li>Learned about object interactions and collision detection.</li>
+                        <li>Explored game logic involving scoring and player lives.</li>
+                    </ul>
+                </div>
+                <div class="project-tags">
+                    <span>Learning</span><span>Game Engine</span><span>Tutorial Based Project</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
