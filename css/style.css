@@ -137,6 +137,13 @@ body {
   width: 100%;
 }
 
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
 .contact-btn {
   text-decoration: none;
   background: var(--red);
@@ -144,6 +151,7 @@ body {
   padding: 10px 19px;
   border-radius: 30px;
   font-size: .85rem;
+  white-space: nowrap;
 }
 
 .menu-toggle {
@@ -154,6 +162,35 @@ body {
   border-radius: 50%;
   font-size: 1.2rem;
   cursor: pointer;
+}
+
+/* RESUME BUTTON */
+
+.resume-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  text-decoration: none;
+  color: var(--red);
+  border: 1px solid var(--red);
+
+  padding: 10px 19px;
+  border-radius: 30px;
+
+  font-family: var(--sans);
+  font-size: .85rem;
+  font-weight: 600;
+  white-space: nowrap;
+
+  transition: all .25s ease;
+}
+
+.resume-btn:hover {
+  background: var(--red);
+  color: var(--paper-light);
+  transform: translateY(-2px);
 }
 
 /* TYPOGRAPHY */
@@ -1042,6 +1079,12 @@ footer a {
   .nav-links a {
     font-size: .88rem;
   }
+
+  .contact-btn,
+  .resume-btn {
+    padding: 8px 14px;
+    font-size: .8rem;
+  }
 }
 
 @media(max-width: 850px) {
@@ -1120,6 +1163,13 @@ footer a {
   .contact-btn {
     display: none;
   }
+
+  .resume-btn {
+    padding: 8px 13px;
+    font-size: .78rem;
+    white-space: nowrap;
+  }
+
 
   .hero {
     grid-template-columns: 1fr;
